@@ -5,8 +5,8 @@ There are several functions available, although some of them are just used as ca
 | chatCommandEntered      | callback | (string) fullcommand | N/A |
 | ProcessedCMD      | callback |   (int) source, (string) command | N/A |
 | OnPlayerCommandProcessed | callback |    (int) source, (string) rawcmdname, (int) SuccessCode | N/A |
-| OnPlayerPreProcessCMD | callback  |    (int) source, (string) command | N/A |
-| isCMDExcludedForPlayer  | function   |    (int) source, (string) cmdName | N/A |
+| OnPlayerPreProcessCMD | callback  |    (int) source, (string) command | 1 to allow the command to process |
+| isCMDExcludedForPlayer  | function   |    (int) source, (string) cmdName | Boolean |
 | excludeCMDForPlayer | function  |   (int) source, (string) cmdFunc | N/A |
 | unloadExcludedCMDSForPlayer | function  |   (int) source | N/A |
-| parseInput | function  |    (string) specifiers, (table) args | N/A |
+| parseInput | function  |    (string) specifiers, (table) args | Boolean |
