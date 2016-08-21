@@ -12,3 +12,14 @@ Below is a list of available functions:
 + excludeCMDForPlayer(source, cmdFunc)
 + unloadExcludedCMDSForPlayer(source)
 + parseInput(specifiers, args)
+
+| Function Name | Type | Arguments |
+| ------------- |:-------------:| -----:|
+| chatCommandEntered      | callback | (string) fullcommand |
+| ProcessedCMD      | callback |   (int) source, (string) command |
+| OnPlayerCommandProcessed | callback |    (int) source, (string) rawcmdname, (int) SuccessCode |
+| OnPlayerPreProcessCMD | callback  |    (int) source, (string) command |
+| isCMDExcludedForPlayer  | function   |    (int) source, (string) cmdName |
+| excludeCMDForPlayer | function  |   (int) source, (string) cmdFunc |
+| unloadExcludedCMDSForPlayer | function  |   (int) source |
+| parseInput | function  |    (string) specifiers, (table) args |
