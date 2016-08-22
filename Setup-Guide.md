@@ -4,7 +4,7 @@ Setting up the command processor is pretty simple. All you do once you download 
 
 #Resource file:
 
-In your main resource file inside your custom server resource folder add server/server_commands.lua to the list so the lua script gets loaded upon server startup. Also make sure the server folder path matches the one on the list, otherwise the script won't load.
+In your main resource file (named __reosource.lua) inside your custom server resource folder add server/server_commands.lua to the list so the lua script gets loaded upon server startup. Also make sure the server folder path matches the one on the list, otherwise the script won't load.
 
 #Ready to go!
 
