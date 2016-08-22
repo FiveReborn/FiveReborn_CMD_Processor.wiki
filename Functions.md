@@ -20,6 +20,15 @@ There are several functions available, although some of them are just used as ca
 + **chatCommandEntered:** Gets executed when a command is entered to later start processing the command.
 + **ProcessedCMD:** Is the function that is responsible for executing the command and returning one of the success codes which are:  _CMD_EXIT_CODE_PREPROC_NOT_ALLOWED, CMD_EXIT_CODE_SUCCESS_.
 + **parseInput:** This function can be used to validate the parameters that were sent to the command, it basically acts as a sscanf except that it doesn't output anything at the moment, it's just used for validation. Returns greater than 0 if everything matches, false if not.
+```
+local arguments = argsToLocals(args)
+if parseInput("fffsd", arguments) then --simply makes sure all the entered arguments are valid
+	local x, y, z, name, money = table.unpack(arguments)
+	TriggerClientEvent('chatMessage', source, '', { 0, 255, 0 }, 'Successful: ' .. x .. ' ' .. y .. ' ' .. z .. ' ' .. name .. ' ' .. money)
+else
+	TriggerClientEvent('chatMessage', source, '', { 255, 0, 0 }, 'Error.')
+end
+```
 + **unloadExcludedCMDSForPlayer:** Unloads commands that may have been excluded for a player before.
 + **excludeCMDForPlayer:** Excludes a command for a player.
 + **isCMDExcludedForPlayer:** Checks if a command is excluded and returns true if it is.
