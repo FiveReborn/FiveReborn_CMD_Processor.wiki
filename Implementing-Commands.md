@@ -2,7 +2,7 @@
 
 Adding commands to your server is pretty much a very simple task, once you've everything setup, just go to the lua script where you wish to add your command and implement it. Here's an example:
 
-```
+```lua
 function CMD_testcmd(source, args, help)
 	if help then
 		TriggerClientEvent('chatMessage', source, '', { 0, 0, 0 }, 'Test command.')
