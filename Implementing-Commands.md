@@ -17,7 +17,7 @@ function CMD_testcmd(source, args, help)
 end
 ```
 
-_Command related functions should always start with "CMD_", which must only be used for commands_. Each command consists of three arguments, source being the playerid / client id, args being a table / array containing the input string after the command (converted to an array of course) and help being a bool, if help is true, help about the command can be displayed as shown in the function. If you want to stop the function from executing, just return 1 inside the "help" condition statement.
+**Command related functions should always start with "CMD_", which must only be used for commands**. Each command consists of three arguments, source being the playerid / client id, args being a table / array containing the input string after the command (converted to an array of course) and help being a bool, if help is true, help about the command can be displayed as shown in the function. If you want to stop the function from executing, just return 1 inside the "help" condition statement.
 
 **argsToLocals** will check if one of the arguments in the table is null and if so it will return nil (null), although this shouldn't ever happen.
 
@@ -31,6 +31,6 @@ _Command related functions should always start with "CMD_", which must only be u
 
 Please note that there's no difference between Float, Double and Integer in lua. They're all treated as numbers but to prevent confusion you may want to stick to the specifiers. They're there for ease of use.
 
-**table.unpack** is simply used to unpack the table and turn them into variables for later usage.
+**table.unpack** is simply used to unpack the table and turn each value of the table into a variable for later usage.
 
 And that's pretty much it for commands.
