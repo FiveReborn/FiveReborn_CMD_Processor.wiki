@@ -30,3 +30,7 @@ _Command related functions should always start with "CMD_", which must only be u
 * s: String
 
 Please note that there's no difference between Float, Double and Integer in lua. They're all treated as numbers but to prevent confusion you may want to stick to the specifiers. They're there for ease of use.
+
+**table.unpack** is simply used to unpack the table and turn them into variables for later usage.
+
+And that's pretty much it for commands.
