@@ -8,4 +8,4 @@ In your main resource file (named __resource.lua) inside your custom server reso
 
 #Ready to go!
 
-That's pretty much it, you should be able to write commands now, check the wiki for information on how to do that.
+That's pretty much it, you should be able to write commands now, check the wiki ([Implementing Commands](https://github.com/FiveReborn/FiveReborn_CMD_Processor/wiki/Implementing-Commands)) for information on how to do that.
