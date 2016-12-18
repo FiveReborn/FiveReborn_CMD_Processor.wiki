@@ -10,6 +10,8 @@ There are several functions available, although some of them are just used as ca
 | excludeCMDForPlayer | function  |   (int) source, (string) cmdFunc | N/A |
 | unloadExcludedCMDSForPlayer | function  |   (int) source | N/A |
 | parseInput | function  |    (string) specifiers, (table) args | Boolean |
+| Command_GetNext_Wrapper | function  |    (int) source, (int) index | String |
+| getRegisteredCommandCount | function  |    (int) source | Integer |
 
 
 ***
@@ -32,3 +34,5 @@ end
 + **unloadExcludedCMDSForPlayer:** Unloads commands that may have been excluded for a player before.
 + **excludeCMDForPlayer:** Excludes a command for a player.
 + **isCMDExcludedForPlayer:** Checks if a command is excluded and returns true if it is.
++ **Command_GetNext_Wrapper:** Will return the name of the command from a table by index for any given player.
++ **getRegisteredCommandCount:** Will return the amount of commands currently registered on the server.
