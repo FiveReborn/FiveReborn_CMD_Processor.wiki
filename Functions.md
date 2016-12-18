@@ -42,9 +42,7 @@ function CMD_commands(source, args, help)
 	if help then
 		TriggerClientEvent('chatMessage', source, '', {0,0,0}, 'Shows commands')
 	end
-	TriggerClientEvent('chatMessage', source, '', {0,0,0}, "Client ID: " .. source)
 	for i = 1, getRegisteredCommandCount(source) do
-		print('test')
 		TriggerClientEvent('chatMessage', source, '', {0,0,0}, "/" .. Command_GetNext_Wrapper(source, i))
 	end
 end
