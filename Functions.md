@@ -12,6 +12,7 @@ There are several functions available, although some of them are just used as ca
 | parseInput | function  |    (string) specifiers, (table) args | Boolean |
 | Command_GetNext_Wrapper | function  |    (int) source, (int) index | String |
 | getRegisteredCommandCount | function  |    (int) source | Integer |
+| getMaxCommands | function | N/A | Integer |
 
 
 ***
@@ -36,7 +37,7 @@ end
 + **isCMDExcludedForPlayer:** Checks if a command is excluded and returns true if it is.
 + **Command_GetNext_Wrapper:** Will return the name of the command from a table by index for any given player.
 + **getRegisteredCommandCount:** Will return the amount of commands currently registered on the server.
-
++ **getMaxCommands:** Gets the maximum command limit in the server defined by `MAX_COMMANDS`.
 ```lua
 function CMD_commands(source, args, help)
 	if help then
