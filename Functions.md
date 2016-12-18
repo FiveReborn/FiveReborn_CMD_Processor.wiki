@@ -36,3 +36,16 @@ end
 + **isCMDExcludedForPlayer:** Checks if a command is excluded and returns true if it is.
 + **Command_GetNext_Wrapper:** Will return the name of the command from a table by index for any given player.
 + **getRegisteredCommandCount:** Will return the amount of commands currently registered on the server.
+
+```lua
+function CMD_commands(source, args, help)
+	if help then
+		TriggerClientEvent('chatMessage', source, '', {0,0,0}, 'Shows commands')
+	end
+	TriggerClientEvent('chatMessage', source, '', {0,0,0}, "Client ID: " .. source)
+	for i = 1, getRegisteredCommandCount(source) do
+		print('test')
+		TriggerClientEvent('chatMessage', source, '', {0,0,0}, "/" .. Command_GetNext_Wrapper(source, i))
+	end
+end
+```
